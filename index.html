@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        try {
+          var k = "portfolio-theme";
+          var t = localStorage.getItem(k);
+          if (t === "light" || t === "dark") {
+            document.documentElement.setAttribute("data-theme", t);
+          } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f4ef" id="meta-theme-color" />
+    <meta
+      name="description"
+      content="Prasad Podaparthi — interior designer &amp; 3D visualizer in Visakhapatnam. Duplex and commercial projects, technical drawings, and presentation-ready renders. Open to full-time roles and freelance work."
+    />
+    <title>Prasad Podaparthi | Interior Design &amp; 3D Visualization</title>
+    <!-- Replace https://example.com with your live site URL so social previews (LinkedIn, WhatsApp) show the correct image. -->
+    <link rel="canonical" href="https://example.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Prasad Podaparthi | Interior Design &amp; 3D Visualization" />
+    <meta
+      property="og:description"
+      content="Interior designer &amp; 3D visualizer — duplex residential, commercial layouts, and client-ready visuals. Visakhapatnam."
+    />
+    <meta property="og:url" content="https://example.com/" />
+    <meta property="og:image" content="https://example.com/og-image.jpg" />
+    <meta property="og:image:alt" content="Interior visualization — residential project by Prasad Podaparthi" />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Prasad Podaparthi | Interior Design &amp; 3D Visualization" />
+    <meta
+      name="twitter:description"
+      content="Interior designer &amp; 3D visualizer — duplex, commercial, and presentation renders."
+    />
+    <meta name="twitter:image" content="https://example.com/og-image.jpg" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      as="image"
+      href="duplex-1/IMG-20260324-WA0010.jpg"
+      fetchpriority="high"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a class="logo" href="#top">
+          <span class="logo-name">
+            <span class="logo-word logo-word--first">Prasad</span>
+            <span class="logo-dot" aria-hidden="true"></span>
+            <span class="logo-word logo-word--last">Podaparthi</span>
+          </span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#contact" class="nav-cta">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-tools">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+            title="Toggle light / dark theme"
+          >
+            <svg
+              class="theme-icon theme-icon--sun"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+            <svg
+              class="theme-icon theme-icon--moon"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="site-nav"
+            aria-label="Open menu"
+          >
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <p class="hero-eyebrow">Interior design · 3D visualization · Visakhapatnam</p>
+          <h1>Spaces that balance function and feeling.</h1>
+          <p class="hero-lead">
+            I design and visualize interiors for residential duplexes, commercial spaces, and
+            mixed projects — from plans and technical drawings to presentation-ready 3D renders.
+            Based in Visakhapatnam; seeking full-time roles and freelance visualization work.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">View work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container narrow">
+          <h2 class="section-title">About</h2>
+          <p class="section-intro">
+            Interior designer and 3D visualizer at Conserve Crafting Comfort Company,
+            Visakhapatnam — home base Warangal, Telangana.
+          </p>
+          <div class="prose">
+            <p>
+              I’m an interior designer and architectural visualization specialist with
+              <strong>1.6+ years</strong> on live projects: space planning, drafting,
+              detailing, and renders clients can approve. I care about duplex homes,
+              commercial layouts, hospitality, and clinics — anywhere clear drawings and
+              strong visuals move a project forward.
+            </p>
+            <p>
+              Day to day that means listening to requirements, choosing materials thoughtfully,
+              and coordinating on site so the design survives from concept to execution.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="skills">
+        <div class="container">
+          <h2 class="section-title">Skills</h2>
+          <p class="section-intro">
+            Tools and capabilities I use across the design pipeline.
+          </p>
+          <ul class="skill-grid">
+            <li>Interior design &amp; space planning</li>
+            <li>Architectural drafting</li>
+            <li>3D modeling &amp; rendering</li>
+            <li>Technical drawings &amp; detailing</li>
+            <li>AutoCAD, SketchUp, 3ds Max, V-Ray / Lumion</li>
+            <li>Adobe Photoshop</li>
+            <li>Material selection &amp; design concepts</li>
+            <li>Client requirement analysis</li>
+            <li>Site coordination</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="container">
+          <h2 class="section-title">Experience</h2>
+          <article class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-dates">2024 — Present</span>
+              <span class="timeline-location">Visakhapatnam</span>
+            </div>
+            <h3>Interior Designer &amp; 3D Visualizer</h3>
+            <p class="timeline-org">Conserve Crafting Comfort Company</p>
+            <ul class="bullet-list">
+              <li>Residential (duplex), commercial, hotel, and clinic layout design projects.</li>
+              <li>Detailed technical drawings and architectural plans.</li>
+              <li>3D models and visualizations for client presentations.</li>
+              <li>Space planning and layout optimization.</li>
+              <li>Collaboration with clients and teams to deliver design concepts.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="work">
+        <div class="container">
+          <h2 class="section-title">Work</h2>
+          <p class="section-intro">
+            Selected Vizag-area work — open a card for the full gallery. Only the most
+            visible project previews automatically; hover to pause.
+          </p>
+          <div class="project-grid">
+            <article class="project-card">
+              <a
+                href="duplex-1/IMG-20260324-WA0008(1).jpg"
+                class="project-media"
+                data-lightbox
+                data-lightbox-gallery="duplex-1"
+              >
+                <img
+                  src="duplex-1/IMG-20260324-WA0008(1).jpg"
+                  alt="Duplex residence, 936 sq.ft, Akkayapalem, Visakhapatnam — interior visualization"
+                  width="800"
+                  height="520"
+                  loading="lazy"
+                />
+              </a>
+              <div class="project-body">
+                <h3>Duplex · 1290 sq.ft · Akkayapalem, Vizag </h3>
+                <p>
+                  Residential duplex — planning, technical drawings, and 3D visualization;
+                  browse the gallery for interior views.
+                </p>
+                <ul class="project-tags">
+                  <li>Space planning</li>
+                  <li>Technical drawings</li>
+                  <li>3D visualization</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <a
+                href="commercial/IMG-20260328-WA0008.jpg"
+                class="project-media"
+                data-lightbox
+                data-lightbox-gallery="commercial"
+              >
+                <img
+                  src="commercial/IMG-20260328-WA0008.jpg"
+                  alt="Commercial layout — interior visualization"
+                  width="800"
+                  height="520"
+                  loading="lazy"
+                />
+              </a>
+              <div class="project-body">
+                <h3>Commercial layout . 1150sqft . Ramnagar Road, Vizag</h3>
+                <p>
+                  Commercial floor planning — circulation, zoning, and presentation visuals
+                  for client review.
+                </p>
+                <ul class="project-tags">
+                  <li>Layout design</li>
+                  <li>Space utilization</li>
+                  <li>Concept development</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <a
+                href="duplex-2/IMG-20251023-WA0003(1).jpg"
+                class="project-media"
+                data-lightbox
+                data-lightbox-gallery="duplex-2"
+              >
+                <img
+                  src="duplex-2/IMG-20251023-WA0003(1).jpg"
+                  alt="Duplex residence, 1665 sq.ft, Seethammadhara, Visakhapatnam — interior visualization"
+                  width="800"
+                  height="520"
+                  loading="lazy"
+                />
+              </a>
+              <div class="project-body">
+                <h3>Duplex · 1665 sq.ft · Seethammadhara, Vizag</h3>
+                <p>
+                  Larger duplex — layouts, detailing, and presentation renders; open the
+                  gallery to walk through each space.
+                </p>
+                <ul class="project-tags">
+                  <li>Space planning</li>
+                  <li>Technical drawings</li>
+                  <li>3D visualization</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <a
+                href="duplex-3/IMG-20260329-WA0019.jpg"
+                class="project-media"
+                data-lightbox
+                data-lightbox-gallery="duplex-3"
+              >
+                <img
+                  src="duplex-3/IMG-20260329-WA0019.jpg"
+                  alt="Duplex residence, 1290 sq.ft, Seethammadhara, Visakhapatnam — interior visualization"
+                  width="800"
+                  height="520"
+                  loading="lazy"
+                />
+              </a>
+              <div class="project-body">
+                <h3>Duplex · 936 sq.ft · Akkayapalem, Vizag</h3>
+                <p>
+                  Duplex residential set — planning, drawings, and visualization; open the
+                  gallery for the full sequence.
+                </p>
+                <ul class="project-tags">
+                  <li>Space planning</li>
+                  <li>Technical drawings</li>
+                  <li>3D visualization</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-cta" id="contact">
+        <div class="container narrow">
+          <h2 class="section-title">Contact</h2>
+          <p class="section-intro">
+            Open to collaborations, freelance visualization, and full-time roles in interior
+            design and architectural visualization — reach out or download my CV.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Location</span>
+              <span>Warangal, Telangana, India</span>
+            </li>
+            <li>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+917659975568">76599 75568</a>
+            </li>
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:podaparthiprasad101@gmail.com">podaparthiprasad101@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">LinkedIn</span>
+              <a
+                href="https://www.linkedin.com/in/prasad-podaparthi-4297403a7/"
+                rel="noopener noreferrer"
+                target="_blank"
+                >Profile</a
+              >
+            </li>
+            <li>
+              <span class="contact-label">Résumé</span>
+              <!-- Add your CV file as resume.pdf in this folder (same level as index.html). -->
+              <a href="resume.pdf" download="Prasad-Podaparthi-Resume.pdf">Download PDF</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Prasad Podaparthi. All rights reserved.</p>
+        <a href="#top" class="back-top">Back to top</a>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+      <button type="button" class="lightbox-prev" aria-label="Previous image" hidden>
+        <span aria-hidden="true">‹</span>
+      </button>
+      <button type="button" class="lightbox-next" aria-label="Next image" hidden>
+        <span aria-hidden="true">›</span>
+      </button>
+      <div class="lightbox-frame">
+        <img class="lightbox-img" src="" alt="" />
+        <p class="lightbox-counter" id="lightbox-counter" hidden></p>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
