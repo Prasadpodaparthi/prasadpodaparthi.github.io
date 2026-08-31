@@ -575,7 +575,7 @@ a:hover {
       rgba(247, 244, 239, 0.72) 58%,
       rgba(247, 244, 239, 0.35) 100%
     ),
-    url("../duplex-1/IMG-20260324-WA0010.jpg");
+    url("../background\ image.png");
   background-size: cover;
   background-position: center right;
   background-repeat: no-repeat;
@@ -588,11 +588,11 @@ a:hover {
     linear-gradient(
       105deg,
       var(--bg) 0%,
-      rgba(18, 17, 16, 0.94) 40%,
-      rgba(18, 17, 16, 0.78) 58%,
-      rgba(18, 17, 16, 0.42) 100%
+      rgba(18, 17, 16, 0.90) 40%,
+      rgba(18, 17, 16, 0.72) 58%,
+      rgba(18, 17, 16, 0.35) 100%
     ),
-    url("../duplex-1/IMG-20260324-WA0010.jpg");
+    url("../background\ image.png");
   background-size: cover;
   background-position: center right;
   background-repeat: no-repeat;
